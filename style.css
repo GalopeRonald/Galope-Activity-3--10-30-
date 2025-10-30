@@ -1,0 +1,193 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+ 
+body {
+  background: #f5f5f5;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+ 
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e1e1e;
+  color: white;
+  padding: 12px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+ 
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+ 
+.menu a {
+  text-decoration: none;
+  color: white;
+  margin: 0 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+ 
+.menu a:hover,
+.menu a.active {
+  background: #ff6b00;
+}
+ 
+
+.toggle-btn {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+ 
+.toggle-btn:hover {
+  transform: scale(1.1);
+}
+ 
+
+.content {
+  padding: 40px;
+  text-align: center;
+}
+ 
+.content h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+ 
+.content p {
+  font-size: 1.1rem;
+  color: #555;
+}
+ 
+
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+ 
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.3s;
+}
+ 
+.card:hover {
+  transform: scale(1.03);
+}
+ 
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+ 
+.card h3 {
+  margin: 10px 0;
+  color: #333;
+}
+ 
+.card p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+ 
+.add-cart {
+  background: #ff6b00;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+ 
+.add-cart:hover {
+  background: #e65c00;
+}
+ 
+
+form {
+  background: white;
+  padding: 20px;
+  max-width: 300px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+ 
+form input {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+ 
+form button {
+  width: 95%;
+  background: #ff6b00;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+ 
+form button:hover {
+  background: #e65c00;
+}
+ 
+
+footer {
+  background: #1e1e1e;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+ 
+
+.dark-mode {
+  background: #121212;
+  color: #f5f5f5;
+}
+ 
+.dark-mode .navbar {
+  background: #222;
+}
+ 
+.dark-mode .menu a {
+  color: #ddd;
+}
+ 
+.dark-mode .card {
+  background: #1e1e1e;
+}
+ 
+.dark-mode form {
+  background: #1e1e1e;
+}
+ 
+.dark-mode footer {
+  background: #222;
+}
+
